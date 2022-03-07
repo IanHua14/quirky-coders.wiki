@@ -1,0 +1,8 @@
+- map of fishing spots
+- spots to get good fishing gear
+- info on fishing gear
+- pro tips on how to fish
+- tutorial on how to fish
+- fishing survey
+- fishing form
+- fishing game
